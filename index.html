@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>똑순이 비서실 · 수민 님 전용 대시보드</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1f2430;
+    --muted: #6b7280;
+    --accent: #2e8b57;
+    --accent-soft: #e9f6ee;
+    --warm: #f59e0b;
+    --warm-soft: #fef3c7;
+    --blue: #2563eb;
+    --blue-soft: #eff6ff;
+    --border: #e5e7eb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 20px 16px 48px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #2e8b57 0%, #3ca36a 100%);
+    color: #fff;
+    padding: 22px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(46, 139, 87, 0.18);
+  }
+  header h1 { font-size: 22px; font-weight: 800; }
+  header p { font-size: 13px; opacity: 0.92; margin-top: 4px; }
+  .badge {
+    background: rgba(255,255,255,0.2);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .stat .label { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .stat .val { font-size: 24px; font-weight: 800; margin: 6px 0 8px; }
+  .stat .sub { font-size: 12px; color: var(--muted); }
+  .bar { height: 8px; background: #edf0f5; border-radius: 999px; overflow: hidden; margin-bottom: 6px; }
+  .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .card h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .list { display: flex; flex-direction: column; gap: 10px; }
+  .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #f0f1f4;
+    border-radius: 12px;
+    font-size: 13px;
+  }
+  .item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+  .item span.meta { color: var(--muted); font-size: 12px; }
+  .pill {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 999px;
+  }
+  .pill.green { background: var(--accent-soft); color: var(--accent); }
+  .pill.warm { background: var(--warm-soft); color: #b45309; }
+  .pill.blue { background: var(--blue-soft); color: var(--blue); }
+  .routine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+  }
+  .routine {
+    padding: 12px;
+    border-radius: 12px;
+    background: #f9fafb;
+    border: 1px solid #eef0f4;
+    font-size: 13px;
+  }
+  .routine .time { font-weight: 800; color: var(--accent); font-size: 12px; }
+  .routine .name { font-weight: 700; margin-top: 4px; }
+  footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🌿 똑순이 비서실</h1>
+      <p>후하맘 님 전용 · 후하맘 블로그·체험단·이벤트 현황판</p>
+    </div>
+    <div class="badge">업데이트: 2026.11.28 (토) 21:50</div>
+  </header>
+
+  <section class="grid-4">
+    <div class="stat">
+      <div class="label">블로그 이웃 (목표 1,000명)</div>
+      <div class="val">825명</div>
+      <div class="bar"><span style="width: 82.5%;"></span></div>
+      <div class="sub">달성률 82.5% · 1,000명 시 커피 이벤트</div>
+    </div>
+    <div class="stat">
+      <div class="label">블로그 일 방문자 (목표 300명)</div>
+      <div class="val">132명</div>
+      <div class="bar"><span style="width: 44%;"></span></div>
+      <div class="sub">등급 준최1 (웨어이즈포스트 Lv.4)</div>
+    </div>
+    <div class="stat">
+      <div class="label">쿠팡 리뷰 현황</div>
+      <div class="val">49건</div>
+      <div class="sub">누적 점수 11,999점 (+388점)</div>
+    </div>
+    <div class="stat">
+      <div class="label">유튜브 구독 이벤트</div>
+      <div class="val">10건 응모</div>
+      <div class="sub">12/01 ~ 12/15 순차 당첨 확인</div>
+    </div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <h2>📝 예약 발행 대기 글 (3건)</h2>
+      <div class="list">
+        <div class="item">
+          <div>
+            <strong>별내한식뷔페 해품달 별내점 후기</strong>
+            <span class="meta">맛집 꿀팁 · 11.6초 슬라이드 영상 포함</span>
+          </div>
+          <span class="pill green">11/29 09:00</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>마운자로 종로보다 싸게 사는법! 2.5mg</strong>
+            <span class="meta">뷰티 꿀팁 · 나만의닥터 + 온누리 7% 노하우</span>
+          </div>
+          <span class="pill green">11/29 14:00</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>2027 초등학교 취학통지서 총정리</strong>
+            <span class="meta">육아 꿀팁 · 예비초1 2020년생 필독</span>
+          </div>
+          <span class="pill blue">11/30 09:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🏆 체험단 당첨 & 다가오는 발표</h2>
+      <div class="list">
+        <div class="item">
+          <div>
+            <strong>구리 대접 (당첨)</strong>
+            <span class="meta">12/06(일) 저녁 방문 · 리뷰 ~12/15</span>
+          </div>
+          <span class="pill warm">12/04 예약알림</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>해품달 별내점 (당첨 · 작성완료)</strong>
+            <span class="meta">내일 09:00 발행 후 강남맛집 URL 등록</span>
+          </div>
+          <span class="pill green">11/29 09:35 등록</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>11/30 발표 대기 (4건)</strong>
+            <span class="meta">남도반상 · 우가든 · 오닭먹자 · 순이청국장</span>
+          </div>
+          <span class="pill blue">11/30 발표</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>12/01~04 발표 대기 (다이어트·식당)</strong>
+            <span class="meta">슬림버니픽(12/1) · 평강랜드(12/2) · 푸드올로지 등(12/4)</span>
+          </div>
+          <span class="pill blue">12월 초 발표</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <h2>🎁 유튜브 이벤트 발표 일정 (10건)</h2>
+      <div class="list">
+        <div class="item">
+          <div><strong>군포시 · 매거진Q TV (헤라 블랙쿠션)</strong></div>
+          <span class="pill blue">12/01 발표</span>
+        </div>
+        <div class="item">
+          <div><strong>서울 중구청 · 대구는 맛있다TV · 부산 연제구</strong></div>
+          <span class="pill blue">12/02~03 발표</span>
+        </div>
+        <div class="item">
+          <div><strong>과장말고 사장하자 (린나이 오븐) · 거창군</strong></div>
+          <span class="pill blue">12/04~05 발표</span>
+        </div>
+        <div class="item">
+          <div><strong>아트박스(벽트리) · 한화TV · 마포구</strong></div>
+          <span class="pill blue">12/10~15 발표</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>⚙️ 매일 자동 비서 루틴</h2>
+      <div class="routine-grid">
+        <div class="routine">
+          <div class="time">매일 08:30</div>
+          <div class="name">네이버페이 · U+ 적립</div>
+        </div>
+        <div class="routine">
+          <div class="time">09:00 · 12:30 · 19:30</div>
+          <div class="name">블로그 서로이웃 · 답글</div>
+        </div>
+        <div class="routine">
+          <div class="time">매일 10:30</div>
+          <div class="name">공공기관 퀴즈 응모</div>
+        </div>
+        <div class="routine">
+          <div class="time">매일 20:00</div>
+          <div class="name">신규 체험단 공고 순찰</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    똑순이 비서실 · 후하맘 님의 시간과 마음을 아껴 드립니다 🌿
+  </footer>
+</div>
+</body>
+</html>
