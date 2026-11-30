@@ -17,6 +17,8 @@
     --blue: #2563eb;
     --blue-soft: #eff6ff;
     --border: #e5e7eb;
+    --pink: #db2777;
+    --pink-soft: #fce7f3;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -66,6 +68,7 @@
   .stat .sub { font-size: 12px; color: var(--muted); }
   .bar { height: 8px; background: #edf0f5; border-radius: 999px; overflow: hidden; margin-bottom: 6px; }
   .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+  .bar.milestone > span { background: linear-gradient(90deg, #2e8b57 0%, #7ac943 100%); }
   .grid-2 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -111,6 +114,29 @@
   .pill.green { background: var(--accent-soft); color: var(--accent); }
   .pill.warm { background: var(--warm-soft); color: #b45309; }
   .pill.blue { background: var(--blue-soft); color: var(--blue); }
+  .pill.pink { background: var(--pink-soft); color: var(--pink); }
+  .milestone-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f1fbf4 100%);
+    border: 1px solid #cdebd7;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .milestone-card h2 { font-size: 16px; font-weight: 700; margin-bottom: 14px; }
+  .milestone-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .milestone {
+    background: #ffffff;
+    border: 1px solid #e3f1e8;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 13px;
+  }
+  .milestone .num { font-size: 20px; font-weight: 800; color: var(--accent); }
+  .milestone .cap { font-size: 12px; color: var(--muted); margin-top: 2px; }
   .routine-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -149,31 +175,53 @@
       <h1>🌿 똑순이 비서실</h1>
       <p>후하맘 님 전용 · 후하맘 블로그·체험단·이벤트 현황판</p>
     </div>
-    <div class="badge">업데이트: 2026.11.30 (월) 10:46</div>
+    <div class="badge">🎉 이웃 1,000명 달성 · 업데이트 2026.11.30 (월) 19:45</div>
   </header>
 
   <section class="grid-4">
     <div class="stat">
-      <div class="label">블로그 이웃 (목표 1,000명)</div>
-      <div class="val">957명</div>
-      <div class="bar"><span style="width: 95.7%;"></span></div>
-      <div class="sub">달성률 95.7% · 1,000명까지 43명 · 일반 이웃 4명 정리 후 전원 서로이웃</div>
+      <div class="label">블로그 이웃 (새 목표 2,000명)</div>
+      <div class="val">1,004명</div>
+      <div class="bar milestone"><span style="width: 50.2%;"></span></div>
+      <div class="sub">1차 목표 1,000명 달성 🎉 · 내가 추가한 992명 · 2,000명까지 996명</div>
     </div>
     <div class="stat">
       <div class="label">블로그 방문자·조회수 (목표 300)</div>
       <div class="val">341</div>
       <div class="bar"><span style="width: 100%;"></span></div>
-      <div class="sub">11/29 일 집계 341로 목표 돌파 · 검색 유입 약 68% · 11/30 집계는 밤에 마감</div>
+      <div class="sub">11/29 일 집계 341로 목표 돌파 · 검색 유입 약 68% · 11/30 집계는 자정 지나 확인</div>
     </div>
     <div class="stat">
       <div class="label">쿠팡 리뷰 현황</div>
-      <div class="val">49건</div>
-      <div class="sub">누적 11,999점 · 미작성 대기 184건 (11/28 기준 · 오늘 새 측정값 없음)</div>
+      <div class="val">62건</div>
+      <div class="sub">누적 16,780점 🎉 15,000점 돌파 · 미작성 180건 · 랭킹 307,341등</div>
     </div>
     <div class="stat">
       <div class="label">유튜브 구독 이벤트</div>
-      <div class="val">58건 응모</div>
-      <div class="sub">11/30부터 매일 11:15 하루 3건 안전 응모 · 오늘 3건은 11:15 예정</div>
+      <div class="val">61건 응모</div>
+      <div class="sub">오늘 11:15 3건 완료 · 11/30 발표 2건은 미당첨 · 12/01~02 발표 확인 예정</div>
+    </div>
+  </section>
+
+  <section class="milestone-card">
+    <h2>🎉 이웃 1,000명 달성 · 다음 목표는 2,000명</h2>
+    <div class="milestone-grid">
+      <div class="milestone">
+        <div class="num">1,000명</div>
+        <div class="cap">1차 목표 달성 (11/30 17:47) · 나를 추가한 이웃 1,004명</div>
+      </div>
+      <div class="milestone">
+        <div class="num">2,000명</div>
+        <div class="cap">새 목표 · 현재 1,004명 (50.2%) · 내가 추가한 992명에서 996명 남음</div>
+      </div>
+      <div class="milestone">
+        <div class="num">12/04</div>
+        <div class="cap">감사 이벤트 참여 마감 · 발표 12/05 오후 · 아이스 아메리카노 10명</div>
+      </div>
+      <div class="milestone">
+        <div class="num">12/05</div>
+        <div class="cap">당첨자 추첨·발표 준비 (11:00 자동 알림) · 발표 댓글은 확인 후 등록</div>
+      </div>
     </div>
   </section>
 
@@ -182,8 +230,22 @@
     <div class="list">
       <div class="item">
         <div>
-          <strong>블로그 이웃 957명 (95.7%) — 1,000명까지 43명</strong>
-          <span class="meta">오늘 오전 이웃추가 일일 한도까지 100건 신청(서로이웃 98건 + 이웃 2건) · 받은 서로이웃 신청 0건</span>
+          <strong>블로그 이웃 1,000명 달성 🎉 (17:47)</strong>
+          <span class="meta">나를 추가한 1,004명 · 내가 추가한 992명 · 1,000명 감사 이벤트 주인공 자격 완성</span>
+        </div>
+        <span class="pill pink">달성</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>[이웃 1000명 감사 이벤트] 17:45 전체공개 발행 + 공지사항 맨 위 고정</strong>
+          <span class="meta">아이스 아메리카노 10명 · 참여 11/30~12/04 · 발표 12/05 오후 · 공감 12 · 댓글 16 · 새 댓글 8건 비밀답글 완료</span>
+        </div>
+        <span class="pill green">발행 완료</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>오전 서로이웃 100건 신청 (서로이웃 98 + 이웃 2)</strong>
+          <span class="meta">일일 한도까지 채움 · 받은 서로이웃 신청은 0건</span>
         </div>
         <span class="pill green">완료</span>
       </div>
@@ -197,21 +259,28 @@
       <div class="item">
         <div>
           <strong>취학통지서 글 09:07 공개 발행 완료</strong>
-          <span class="meta">2027 초등학교 취학통지서 온라인 발급 방법 총정리 · 예약 대기에서 발행 완료로 이동</span>
+          <span class="meta">2027 초등학교 취학통지서 온라인 발급 방법 총정리 · 예비초1 2020년생 필독</span>
         </div>
         <span class="pill green">발행 완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>내 글 새 댓글 비밀답글 10건 등록</strong>
-          <span class="meta">마운자로 3 · 해품달 3 · 우삼겹무볶음밥 2 · 살림꿀팁 1 · 홍콩 DPA 1(구매 방법 문의 답변)</span>
+          <strong>쿠팡 리뷰 13건 추가 등록 (49 → 62건)</strong>
+          <span class="meta">11,999 → 16,780점 🎉 15,000점 돌파 · 광천김 16봉 · 초등수학 3-2 · 케찹 · 맛술 · 참기름 · 곰곰 우유 · 다진마늘</span>
         </div>
         <span class="pill green">완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>이웃 집 맞방문 3곳 (공감 + 댓글)</strong>
-          <span class="meta">home_pick 어드벤트캘린더 · iktopia 인덕션 덮개 · cyfl 레고 캘린더</span>
+          <strong>시흥 주말 맛집 체험단 4곳 블로그 전용 신청</strong>
+          <span class="meta">손정보쌈 점심(발표 12/03) · 진심왕돈까스(12/07) · 물왕회관(12/10) · 장심도(12/11)</span>
+        </div>
+        <span class="pill green">신청 완료</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>유튜브 이벤트 3건 응모 (누적 61건)</strong>
+          <span class="meta">백호돌이TV 2건(구글폼까지 제출) · 풀무원 1건 · 스팸 검토 없이 최신순 노출 확인</span>
         </div>
         <span class="pill green">완료</span>
       </div>
@@ -224,38 +293,38 @@
       </div>
       <div class="item">
         <div>
-          <strong>공공기관 퀴즈·설문 37건 응모</strong>
-          <span class="meta">밤샘 36건 + 오늘 오전 국립중앙도서관 하반기 만족도 설문 1건 · 로그인 없는 공식 기관만</span>
+          <strong>공공기관 퀴즈·설문 37건+ 응모</strong>
+          <span class="meta">밤샘 36건 + 국립중앙도서관 하반기 만족도 설문 1건 · 로그인 없는 공식 기관만</span>
         </div>
         <span class="pill green">응모 완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>한자 8급 자료 요청 · 받은 신청 확인</strong>
-          <span class="meta">[후하맘 8급] 자료 요청 0건(한자 글 댓글 38 그대로) · 받은 서로이웃 신청 0건</span>
+          <strong>12/04 반찬 6종 글 예약 발행 완료 · 한식조리기능사 자격증 가림</strong>
+          <span class="meta">9,520원 40분 반찬 6종 · 12/04(금) 09:00 예약 · 자격증 개인정보 모자이크</span>
         </div>
-        <span class="pill blue">변동 없음</span>
+        <span class="pill green">예약 완료</span>
       </div>
     </div>
   </section>
 
   <section class="grid-2">
     <div class="card">
-      <h2>📝 예약 발행 대기 글 (4건)</h2>
+      <h2>📝 발행 완료 &amp; 예약 발행 대기 글</h2>
       <div class="list">
         <div class="item">
           <div>
             <strong>2027 초등학교 취학통지서 온라인 발급 총정리</strong>
-            <span class="meta">육아 꿀팁 · 예비초1 2020년생 필독</span>
+            <span class="meta">육아 꿀팁 · 예비초1 2020년생 필독 · 전체공개 발행</span>
           </div>
           <span class="pill green">11/30 09:07 발행</span>
         </div>
         <div class="item">
           <div>
-            <strong>사이판 10박 11일 호텔 3곳 비교</strong>
-            <span class="meta">크라운 프라자·월드리조트·PIC 솔직 후기 · 사진 19장</span>
+            <strong>[이웃 1000명 감사 이벤트] 아이스 아메리카노 10분께 쏩니다!</strong>
+            <span class="meta">참여 11/30~12/04 · 발표 12/05 오후 · 상단 공지 고정 · 캐리커처 배너</span>
           </div>
-          <span class="pill green">12/01 09:00</span>
+          <span class="pill pink">11/30 17:45 발행</span>
         </div>
         <div class="item">
           <div>
@@ -266,93 +335,100 @@
         </div>
         <div class="item">
           <div>
-            <strong>[이웃 1000명 감사 이벤트] 아이스 아메리카노 10분께 쏩니다!</strong>
-            <span class="meta">참여 12/3~12/7 · 당첨 발표 12/8 오후 · 배너 이미지 상단 삽입</span>
+            <strong>엄마표 한자 7급 자료 (대한검정회)</strong>
+            <span class="meta">자격증 개인정보 가림 + 파스텔 핑크 PDF 2종 완성</span>
           </div>
           <span class="pill green">12/03 09:00</span>
         </div>
         <div class="item">
           <div>
+            <strong>쿠팡 9,520원으로 만든 반찬 6종</strong>
+            <span class="meta">40분 완성 · 재료비 캡처·레시피 포함 · 12/04 09:00 예약 완료</span>
+          </div>
+          <span class="pill green">12/04 09:00</span>
+        </div>
+        <div class="item">
+          <div>
             <strong>엄마표 영어 유튜브 추천 이 5개만 보면 파닉스까지 끝!</strong>
-            <span class="meta">갓 입문 필수 코스 · Super Simple Songs·톰토미·Tora the Teacher·Alphablocks·리틀팍스</span>
+            <span class="meta">Super Simple Songs·톰토미·Tora the Teacher·Alphablocks·리틀팍스</span>
           </div>
           <span class="pill green">12/05 14:00</span>
         </div>
         <div class="item">
           <div>
-            <strong>오늘 발행분</strong>
-            <span class="meta">취학통지서 총정리 — 09:07 공개 확인</span>
+            <strong>사이판 10박 11일 호텔 3곳 비교</strong>
+            <span class="meta">크라운 프라자·월드리조트·PIC · 사진·캡션 정리 끝 · 공개일 미정</span>
           </div>
-          <span class="pill blue">발행 완료</span>
+          <span class="pill blue">비공개 보류</span>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <h2>🏆 체험단 당첨 & 다가오는 발표</h2>
+      <h2>🏆 체험단 당첨 &amp; 다가오는 발표</h2>
       <div class="list">
         <div class="item">
           <div>
-            <strong>해품달 별내점 (종료)</strong>
-            <span class="meta">블로그·강남맛집·영수증 리뷰 3종 등록 완료 · 캠페인 종료 처리</span>
+            <strong>다이나믹온 시흥플랑드르 (당첨)</strong>
+            <span class="meta">12/13(일) 방문 예정 · 이용자1+보호자1 · 방문 2~3일 전 문자 예약 필수 · 리뷰 12/17까지</span>
           </div>
-          <span class="pill green">종료</span>
-        </div>
-        <div class="item">
-          <div>
-            <strong>구리 대접 (당첨)</strong>
-            <span class="meta">12/06(일) 저녁 방문 · 5만원 2인권 · 리뷰 ~12/15</span>
-          </div>
-          <span class="pill warm">12/04 예약알림</span>
-        </div>
-        <div class="item">
-          <div>
-            <strong>양평 굼프로곤충농장 (당첨)</strong>
-            <span class="meta">12/06(일) 낮 · 4인 입장+만들기 · 리뷰 ~12/16 · 예약 시 이름 '강남맛집'</span>
-          </div>
-          <span class="pill warm">12/04 예약</span>
-        </div>
-        <div class="item">
-          <div>
-            <strong>모래알쏭쏭 (당첨)</strong>
-            <span class="meta">도보권 · 리뷰 ~12/16 · 12/05 후기 발행 예정</span>
-          </div>
-          <span class="pill blue">12/05 예정</span>
+          <span class="pill warm">12/13</span>
         </div>
         <div class="item">
           <div>
             <strong>예술아노올자 헤이리 (당첨)</strong>
-            <span class="meta">리뷰 ~12/15 · 12/12(토) 파주 나들이 코스로 예약</span>
+            <span class="meta">12/12(토) 파주 나들이 코스 · 리뷰 12/15까지</span>
           </div>
-          <span class="pill blue">12/12 예정</span>
+          <span class="pill blue">12/12</span>
         </div>
         <div class="item">
           <div>
-            <strong>오늘(11/30) 발표 6건</strong>
-            <span class="meta">남도반상 · 우가든 운정점 · 동구릉기와집 · 수락산스파빌 · 순이청국장 · 점프 노원 — 오후에 뜨는 대로 확인</span>
+            <strong>양평 굼프로곤충농장 (당첨)</strong>
+            <span class="meta">12/06(일) 낮 · 4인 입장+만들기 · 리뷰 12/16까지</span>
           </div>
-          <span class="pill warm">오늘 발표</span>
+          <span class="pill warm">12/06</span>
         </div>
         <div class="item">
           <div>
-            <strong>12/01~04 발표 대기</strong>
-            <span class="meta">예술정원1999·담가화로구이(12/1) · 평강랜드(12/2) · 강남맛집 4건(12/3) 등</span>
+            <strong>구리 대접 (당첨)</strong>
+            <span class="meta">12/06(일) 저녁 · 5만원 2인권 · 리뷰 12/15까지</span>
           </div>
-          <span class="pill blue">12월 초</span>
+          <span class="pill warm">12/06</span>
         </div>
         <div class="item">
           <div>
-            <strong>칡산에족발보쌈 — 최종 미선정</strong>
-            <span class="meta">11/27 발표 · 선정 목록에 없음 확인</span>
+            <strong>모래알쏭쏭 (당첨)</strong>
+            <span class="meta">12/05 후기 발행 예정 · 리뷰 12/16까지</span>
           </div>
-          <span class="pill blue">미선정</span>
+          <span class="pill blue">12/05</span>
         </div>
         <div class="item">
           <div>
-            <strong>포포몬 울아빠짜장 — 상시선정 대기</strong>
-            <span class="meta">모집 마감 11/30 · 아달당(~12/01) · 프로게이너(~12/04)도 대기</span>
+            <strong>시흥 맛집 4곳 신청 (블로그 전용)</strong>
+            <span class="meta">손정보쌈 점심 12/03 · 진심왕돈까스 12/07 · 물왕회관 12/10 · 장심도 12/11 발표</span>
           </div>
-          <span class="pill blue">~11/30</span>
+          <span class="pill blue">심사 중</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>리뷰플레이스 배송형 2건 신청</strong>
+            <span class="meta">칼슘단백쌀 800g(발표 12/04) · 냉동 아보카도바나나믹스 1kg(발표 12/08)</span>
+          </div>
+          <span class="pill blue">진행 중</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>오늘(11/30) 발표 7건 — 결과 미반영</strong>
+            <span class="meta">남도반상 · 우가든 운정점 · 동구릉기와집 · 수락산스파빌 · 순이청국장 · 점프 노원 · 예술정원1999 → 내일 재확인</span>
+          </div>
+          <span class="pill warm">12/01 확인</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>12/01 발표</strong>
+            <span class="meta">담가화로구이 · 코지앤퍼지 · 레뷰 4건(뉴베러 슬림버니픽·신강양꼬치 다산점·양평양화로·북한강참나무바베큐)</span>
+          </div>
+          <span class="pill blue">12/01</span>
         </div>
       </div>
     </div>
@@ -362,24 +438,24 @@
     <h2>📅 이번 주 블로그 발행 라인업 (11/30 ~ 12/05)</h2>
     <div class="list">
       <div class="item">
-        <div><strong>월 (11/30) · 2027 초등학교 취학통지서 온라인 발급 방법 총정리</strong><span class="meta">육아 꿀팁 · 09:07 공개 발행 완료</span></div>
-        <span class="pill green">발행 완료</span>
+        <div><strong>월 (11/30) · 2027 초등학교 취학통지서 총정리 + 이웃 1,000명 감사 이벤트</strong><span class="meta">09:07 · 17:45 전체공개 발행 · 이벤트 글은 공지 상단 고정</span></div>
+        <span class="pill green">2건 발행</span>
       </div>
       <div class="item">
-        <div><strong>화 (12/01) · 사이판 10박 11일 호텔 3곳 비교</strong><span class="meta">크라운·월드·PIC 솔직 후기 · 09:00 예약 완료</span></div>
-        <span class="pill green">예약 완료</span>
+        <div><strong>화 (12/01) · 예약 글 비어 있음</strong><span class="meta">사이판 호텔 비교 글은 비공개 보류 · 공개 여부만 정하면 바로 올릴 수 있음</span></div>
+        <span class="pill blue">미정</span>
       </div>
       <div class="item">
         <div><strong>수 (12/02) · 데이캠파크 의정부점 후기</strong><span class="meta">아이랑 가볼만한 곳 · 09:00 예약 완료</span></div>
         <span class="pill green">예약 완료</span>
       </div>
       <div class="item">
-        <div><strong>목 (12/03) · [이웃 1000명 감사 이벤트] 아이스 아메리카노 10분께 쏩니다!</strong><span class="meta">1,000명 돌파 기념 첫 이벤트 · 09:00 예약 완료 (현재 957명)</span></div>
+        <div><strong>목 (12/03) · 엄마표 한자 7급 자료</strong><span class="meta">자격증 가림 + 핑크 PDF 2종 · 09:00 예약 완료</span></div>
         <span class="pill green">예약 완료</span>
       </div>
       <div class="item">
-        <div><strong>금 (12/04) · 쿠팡 1만원으로 반찬 5개 만들기</strong><span class="meta">직접 요리 후 사진 받아 작성</span></div>
-        <span class="pill warm">사진 대기</span>
+        <div><strong>금 (12/04) · 9,520원 반찬 6종</strong><span class="meta">40분 완성 쿠팡 재료비 인증 · 09:00 예약 완료</span></div>
+        <span class="pill green">예약 완료</span>
       </div>
       <div class="item">
         <div><strong>토 (12/05) · 엄마표 영어 유튜브 추천 5곳 (14:00) · 모래알쏭쏭 후기</strong><span class="meta">영어 유튜브는 14:00 예약 완료 · 모래알쏭쏭 후기는 시간대 미정</span></div>
@@ -390,15 +466,19 @@
 
   <section class="grid-2">
     <div class="card">
-      <h2>🎁 유튜브 이벤트 발표 일정 (누적 58건)</h2>
+      <h2>🎁 유튜브 이벤트 발표 일정 (누적 61건)</h2>
       <div class="list">
         <div class="item">
-          <div><strong>한국조폐공사 · 국민권익위원회</strong><span class="meta">BHC 치킨+콜라 · 할리스 화이트초코 · 오후 2시 확인 예정</span></div>
-          <span class="pill warm">오늘 14:00</span>
+          <div><strong>한국조폐공사 · 국민권익위원회</strong><span class="meta">14:00 확인 완료 · 두 건 모두 미당첨 (공식 고정댓글 명단과 대조)</span></div>
+          <span class="pill blue">미당첨</span>
         </div>
         <div class="item">
           <div><strong>군포시 · 매거진Q TV · 하남시 · NH저축은행</strong><span class="meta">헤라 블랙쿠션 · KFC · 메가커피 등</span></div>
-          <span class="pill blue">12/01~02 발표</span>
+          <span class="pill warm">12/01~02 발표</span>
+        </div>
+        <div class="item">
+          <div><strong>백호돌이TV 2건 · 풀무원</strong><span class="meta">맥도날드 맥머핀 세트 · 메가커피 세트 · 투썸 아메리카노 (오늘 응모분)</span></div>
+          <span class="pill blue">12/02~10 발표</span>
         </div>
         <div class="item">
           <div><strong>대구는 맛있다TV · 부산 연제구 · 행정안전부 · 보건복지부</strong><span class="meta">치킨·상품권·배민 1만원 등</span></div>
@@ -413,12 +493,8 @@
           <span class="pill blue">12/10~29 발표</span>
         </div>
         <div class="item">
-          <div><strong>오늘 11:15 하루 3건 안전 응모</strong><span class="meta">신규 이벤트 3건 · 연속 댓글 스팸 검토를 피해 3건씩만</span></div>
+          <div><strong>다음 회차 후보</strong><span class="meta">백호돌이TV 9ACxsaQpW5o 폼 재확인 · 전력거래소(12/02) · KB국민은행(12/03) · 볼보그룹코리아(12/03)</span></div>
           <span class="pill warm">11:15 예정</span>
-        </div>
-        <div class="item">
-          <div><strong>전북생태관광 (메가커피 50명)</strong><span class="meta">구독·댓글 완료 · 카카오 폼 제출만 남음 (마감 12/10 · 발표 12/14)</span></div>
-          <span class="pill warm">폼 1건 대기</span>
         </div>
       </div>
     </div>
@@ -452,13 +528,13 @@
         </div>
       </div>
       <div class="note" style="margin-top: 12px;">
-        <b>오늘 남은 일 · 내일 챙길 것</b><br>
-        · 11:15 유튜브 신규 3건 안전 응모<br>
-        · 14:00 유튜브 2건(조폐공사·권익위) + 강남맛집 6건 발표 확인 → 결과 바로 보고<br>
-        · <b>오늘 소멸</b> 다이소 93p · 한글박물관 맞춤법 퀴즈 마감<br>
+        <b>오늘 밤 · 내일 챙길 것</b><br>
+        · 1,000명 이벤트 새 댓글·공감 계속 확인 → 비밀답글 달기<br>
+        · <b>12/01 아침</b> 오늘 발표 7건 최종 판정 + 12/01 발표(담가화로구이·코지앤퍼지·레뷰 4건) 확인<br>
         · 12/01 새 달 — 네이버페이·U+ 12월 출석 이벤트 새 페이지 확인 (11월 이벤트 종료)<br>
-        · 보낸 서로이웃 미수락 대기 224건 정리 여부 결정 대기<br>
-        · 12/03 이벤트 글은 이웃 1,000명 맞춰 공개 (현재 957명 · 43명 남음)
+        · 서로이웃은 <b>'내가 추가한' 2,000명</b>까지 계속 (하루 한도 100건 · 지금 992명)<br>
+        · 12/02 데이캠파크 · 12/03 한자 7급 · 12/04 반찬 6종 예약 발행 대기<br>
+        · 12/05 14:00 모래알쏭쏭 후기 발행 시간 정하기 · 12/13 시흥 키즈카페 문자 예약
       </div>
     </div>
   </section>
