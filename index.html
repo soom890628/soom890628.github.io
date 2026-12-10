@@ -69,6 +69,7 @@
   .bar { height: 8px; background: #edf0f5; border-radius: 999px; overflow: hidden; margin-bottom: 6px; }
   .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
   .bar.goal > span { background: linear-gradient(90deg, #2e8b57 0%, #7ac943 100%); }
+  .bar.full > span { background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 100%); }
   .grid-2 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -175,36 +176,42 @@
       <h1>🌿 똑순이 비서실</h1>
       <p>후하맘 님 전용 · 후하맘 블로그·체험단·이벤트 현황판</p>
     </div>
-    <div class="badge">🎉 이웃 1,474명 · 오늘 26건 응모 · 체험단 16곳 · 업데이트 2026.12.09 (수) 21:40</div>
+    <div class="badge">🎉 이웃 1,582명 · 오늘 323명 방문 · 응모 20건 · 체험단 17곳 · 업데이트 2026.12.10 (목) 21:30</div>
   </header>
 
   <section class="grid-4" style="grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));">
     <div class="stat">
       <div class="label">블로그 이웃 (목표 2,000명)</div>
-      <div class="val">1,474명 🎉</div>
-      <div class="bar goal"><span style="width: 73.7%;"></span></div>
-      <div class="sub">2,000명까지 526명 · 11/30 1,000명 달성은 그대로 · 오늘 1,446명에서 +28명(먼저 신청해 주신 맞이웃 수락분)</div>
+      <div class="val">1,582명 🎉</div>
+      <div class="bar goal"><span style="width: 79.1%;"></span></div>
+      <div class="sub">2,000명까지 418명 · 오늘 09시 1,513명 → 저녁 1,582명(+69명) · 09:44 1,500명 돌파 · 내가 신청한 47명(오전 25 + 오후 22)이 계속 수락되는 중</div>
+    </div>
+    <div class="stat">
+      <div class="label">오늘 일 방문자 · 조회 323회</div>
+      <div class="val">323회 🎯</div>
+      <div class="bar full"><span style="width: 100%;"></span></div>
+      <div class="sub">목표 300명 <b>달성</b> · 어제 187회보다 +73% · 공감 50 · 댓글 69 · 이웃 +4 · 검색 유입 39.9%로 상승 · 네이버 모바일 리빙푸드판 1건 노출</div>
     </div>
     <div class="stat">
       <div class="label">쿠팡 리뷰 현황</div>
       <div class="val">113건</div>
-      <div class="sub">누적 29,203점 · 랭킹 230,390등 · 오늘은 3일 이내 임박 0건이라 그대로 · 다음 기한 12/14(9.15 배송분)</div>
+      <div class="sub">누적 29,203점 · 랭킹 230,390등 · 미작성 149건 · 다음 기한 12/11(9.15 배송 드라이기 1건이 오늘부터 등록 대상)</div>
     </div>
     <div class="stat">
       <div class="label">오늘 무료 이벤트 응모</div>
-      <div class="val">26건 🎉</div>
+      <div class="val">20건 🎉</div>
       <div class="bar"><span style="width: 100%;"></span></div>
-      <div class="sub">유튜브 17 + 웹·구글폼 5 + 직접 4 · 하루 목표 20건의 130% · 스팸 보류 0건 · 밤 추가 회차는 신규 0건</div>
+      <div class="sub">유튜브 15 + 웹·구글폼 5 · 하루 목표 20건 100% · 스팸 보류 0건 · 12월 누적 유튜브 약 197건</div>
     </div>
     <div class="stat">
       <div class="label">12월 체험단</div>
-      <div class="val">16곳</div>
-      <div class="sub">리뷰 완료 6곳 · 다녀올 5일(12/12·13·18·19·20) · 오늘 예술아노올자 취소 · 신규 선정 0곳</div>
+      <div class="val">17곳</div>
+      <div class="sub">리뷰 완료 6곳 · 다녀올 6일(12/12·13·17·19·20·27) · 오늘 새 당첨 1곳(맘스홀릭 보아 흑염소 69,000원)</div>
     </div>
     <div class="stat">
-      <div class="label">쿠팡체험단</div>
-      <div class="val">품절 취소</div>
-      <div class="sub">도가니곰탕 재고 소진으로 취소되고 쿠폰 초기화 · 재입고는 자정 전후와 평일 오전 9~10시 · 12/22 15:55 알림은 그대로</div>
+      <div class="label">쿠팡체험단 2차</div>
+      <div class="val">도가니곰탕</div>
+      <div class="sub">리뷰 마감 12/21(약 1.1만원) · 12/09 품절로 취소돼 쿠폰 초기화 → 재입고 확인 중 · 12/22 15:55 고가 오픈 알림은 그대로</div>
     </div>
   </section>
 
@@ -212,103 +219,124 @@
     <h2>🎉 이웃 1,000명 달성 · 다음 목표는 2,000명</h2>
     <div class="milestone-grid">
       <div class="milestone">
-        <div class="num">1,474명</div>
-        <div class="cap">1차 목표 1,000명 달성(11/30) 뒤 474명 더 · 12/09 하루에만 1,446명에서 1,474명으로</div>
+        <div class="num">1,582명</div>
+        <div class="cap">1차 목표 1,000명 달성(11/30) 뒤 582명 더 · 오늘 하루에만 +69명(09시 1,513 → 저녁 1,582)</div>
       </div>
       <div class="milestone">
         <div class="num">2,000명</div>
-        <div class="cap">새 목표 · 현재 73.7% · 네이버 로그인이 풀리는 대로 하루 25~50명씩 다시 채웁니다</div>
+        <div class="cap">새 목표 · 현재 79.1% · 오늘 47명 신청에서 네이버 일일 한도에 걸려 내일 09:00부터 다시 25명씩</div>
       </div>
       <div class="milestone">
         <div class="num">8 / 10명</div>
         <div class="cap">1,000명 감사 이벤트 · 기프티콘 8명 발송 완료 · 남은 2명은 12/08 마감까지 회신이 없어 마무리</div>
       </div>
       <div class="milestone">
-        <div class="num">116명</div>
-        <div class="cap">오늘 일 방문자(21:40) · 목표 300명 · 12/06 340명이 최고였고 최근 7일 평균 287명 · 소통이 쉬어 검색 유입으로 회복 중</div>
+        <div class="num">323회</div>
+        <div class="cap">오늘 일 방문자(20:51) · 목표 300명 달성 · 오늘 아침 올린 연말정산 글이 다이소 글을 제치고 1위(114회)</div>
       </div>
     </div>
   </section>
 
   <section class="card" style="margin-bottom: 16px;">
-    <h2>✅ 오늘(12/09 수) 똑순이가 해 둔 일</h2>
+    <h2>✅ 오늘(12/10 목) 똑순이가 해 둔 일</h2>
     <div class="list">
       <div class="item">
         <div>
-          <strong>다이소 만 원 주방템 글 발행 검수 완료</strong>
-          <span class="meta">09:24 발행(게시글 224509480675) · 1,000원짜리 주방 살림템 10가지 · 쉼표 0개·오타 0건·사진 순서까지 확인</span>
+          <strong>네이버 로그인 완전 복구 — 2단계 인증 관문 통과</strong>
+          <span class="meta">12/04부터 막혔던 로그인이 09:07에 풀려 오전 09:00 회차부터 바로 재개 · 블로그 개편으로 PC 관리 주소가 모두 사라져 모바일 경로로 전부 전환</span>
+        </div>
+        <span class="pill green">복구</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>연말정산 고향사랑기부제 글 발행 검수 · 조회 1위 역전</strong>
+          <span class="meta">07:2x 사용자가 발행(게시글 224510700492) · 15:22에 다이소 글을 제치고 전체 1위(현재 114회) · 검색 유입 40% 이상</span>
         </div>
         <span class="pill pink">오늘 발행</span>
       </div>
       <div class="item">
         <div>
-          <strong>연말정산 고향사랑기부제 한우 600g 글 — 제목 확정·본문 최종 다듬음</strong>
-          <span class="meta">2026 연말정산 아직이면 12월 15일 전 필수! 10만 원 돌려받고 한우 600g 0원 · 답례품 증량 마감 12/15 · 사진 3장과 태그까지 준비 완료</span>
-        </div>
-        <span class="pill blue">내일 발행</span>
-      </div>
-      <div class="item">
-        <div>
-          <strong>무료 이벤트 26건 — 하루 목표의 130% 🎉</strong>
-          <span class="meta">유튜브 댓글 17건(오후·저녁 5회차, 첫 댓글 노출 전부 확인) + 웹·구글폼 5건 + 직접 4건 · 스팸 보류 0건 · 밤 회차는 기응모·배송주소 필수로 0건</span>
+          <strong>이웃 1,500명 돌파 🫢 → 하루 만에 1,582명</strong>
+          <span class="meta">09:44 수민 님이 알려 주심 · 오전 25명 + 오후 22명 신청 전원 '서로이웃 신청 완료' 확인 · 오후 13:0x에 네이버 일일 한도 도달</span>
         </div>
         <span class="pill green">완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>오늘 유튜브 당첨 확인 — 당첨 0건 · 미당첨 7건 확정</strong>
-          <span class="meta">캐논코리아·여행은 인천이지·미래에셋·NCS·현대리바트·KTV국민방송·KB국민은행 · 미발표 8건은 12/10 14:00에 다시</span>
+          <strong>블로그 소통 — 비밀답글 20여 건 + 이웃 방문 40여 곳</strong>
+          <span class="meta">오전·점심·오후·저녁·19:30 다섯 회차 · 전부 공개 댓글 한두 줄·쉼표 0개·'~구요'·🥹🩷 · '잠시후 다시 이용해주세요' 0회(오전 1회 제외)</span>
         </div>
-        <span class="pill warm">확인 완료</span>
+        <span class="pill green">완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>12/12 예술아노올자 취소 — 파주는 저녁 우가든만</strong>
-          <span class="meta">업체 연락 불가로 수민 님이 취소 · 예약 알림에서도 빼고 우가든·옛날국밥·다이나믹온·물왕회관 4곳만 남김 · 대신 20분 이내 파주 실내 체험·스타필드빌리지 운정 코스 안내</span>
+          <strong>맘스홀릭 보아 흑염소 체험단 당첨 🎉 (69,000원)</strong>
+          <span class="meta">천호엔케어 메일 도착 · 제품 12/11까지 수령 · 오늘 카페 후기 게시판 등록 완료(움짤 포함) · 블로그 후기는 내일 오전 · 제출폼 마감 12/20</span>
         </div>
-        <span class="pill warm">일정 변경</span>
+        <span class="pill pink">새 당첨</span>
       </div>
       <div class="item">
         <div>
-          <strong>피클리 첫 로그인 · 블로그 등급 '스탠다드' 확정</strong>
-          <span class="meta">번호로 로그인 성공(금고에 저장) · 그린 이상인 쥬라리움 6개 지점(하남·파주·금천·청라·동탄·세종)은 신청 불가 · 등급은 다음 달 재측정 때 그린 승급 확인</span>
+          <strong>카카오톡 선물하기 아로마틱 퍼퓸 핸드크림 당첨</strong>
+          <span class="meta">오늘 출고 예정 · 기간 내 후기 미작성 시 영구 당첨 제한이 걸려 도착하면 바로 후기 준비</span>
         </div>
-        <span class="pill blue">확인 완료</span>
+        <span class="pill pink">새 당첨</span>
       </div>
       <div class="item">
         <div>
-          <strong>온누리장작구이 12/19 4인 즉시 확정 → 예약 마감으로 당일 취소</strong>
-          <span class="meta">모둠A 들깨오리전골 59,000원 상당 · 네이버 플레이스 19일 예약이 꽉 차 방문 불가 → 경고·패널티 없이 취소 완료</span>
+          <strong>12월 당첨 환산 정리 — 확인된 금액 514,500원</strong>
+          <span class="meta">기존 404,500원 + 스시노칸도 30,000 + 도가니곰탕 11,000 + 보아 흑염소 69,000 · 금액 미집계 7곳과 핸드크림까지 더하면 체감 85만~95만 원대(쿠팡 포인트 별도)</span>
         </div>
-        <span class="pill warm">취소</span>
+        <span class="pill blue">정리</span>
       </div>
       <div class="item">
         <div>
-          <strong>8개 플랫폼 주말 체험단 후보 조사 — URL까지 정리</strong>
-          <span class="meta">피클리·포포몬·강남맛집·레뷰·리뷰노트·디너의여왕·서울오빠·리뷰플레이스 · 주말 가능한 곳만(쥬라리움·수락산스파빌·고반식당·육감돼지·손정보쌈·헬로팬닭갈비·린온 성수·낙소당 구리·자갈집 수택) · 신청은 수민 님 선택 대기</span>
+          <strong>포포몬 배송형 4건 신청 완료</strong>
+          <span class="meta">모카리움 목화솜 침구 60만원 상당 · 원웨이 치석제거기 · 닥터두두두 샤워기헤드 · 휘게 미니 마사지건 · 전부 블로그 전용·무료·인스타 콘텐츠 없음</span>
         </div>
-        <span class="pill green">조사 완료</span>
+        <span class="pill green">신청 완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>쿠팡체험단 품절 취소 · 재입고 시간 안내</strong>
-          <span class="meta">도가니곰탕이 품절로 취소되고 쿠폰은 초기화 · 공식 FAQ로 재입고는 자정 전후·평일 오전 9~10시가 많고 취소표가 수시로 풀린다고 확인 · 재입고 알림과 쿠폰·실재고 동시 확인까지 정리</span>
+          <strong>맛집 체험단 5건 접수 — 강남맛집 3 · 디너의여왕 1 · 리뷰노트 1</strong>
+          <span class="meta">동양화양꼬치(별내) · 쿠우쿠우 하남미사 · 아바이감자옹심이(배송형) · 알라이 21차(구리) · 트윈트리(남양주) · 강남맛집은 비밀번호 대신 네이버 로그인으로 접수</span>
         </div>
-        <span class="pill blue">안내</span>
+        <span class="pill green">접수 완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>네이버 로그인 차단 지속 — 오늘 3회차 모두 쉼</strong>
-          <span class="meta">12:30 회차는 영수증 보안확인까지 떠서 입력 없이 바로 닫음 · 19:30은 수민 님 지시("로그인은 내일 해보자")대로 건너뜀 · 서로이웃 신규 0명</span>
+          <strong>무료 이벤트 20건 — 저녁에 유튜브 5건 더 채워 목표 달성 🎉</strong>
+          <span class="meta">유튜브 15건(11:45·14:29·15:53·17:11·20:24·20:38 회차, 전건 최신순 노출 확인) + 웹·구글폼 5건 · 스팸 보류 0건</span>
         </div>
-        <span class="pill warm">보류</span>
+        <span class="pill green">완료</span>
       </div>
       <div class="item">
         <div>
-          <strong>다음 주 1일 1포스팅 라인업 정리</strong>
-          <span class="meta">마운자로 2주 차 후기 · 굿윌스토어 기부 연말정산 · 겨울방학 국물요리나 아이 점심 · 주말 체험단 후기 · 한자·파닉스 복습 · 겨울 속건조 성분</span>
+          <strong>미당첨 확정 유튜브 채널 30곳 구독 취소</strong>
+          <span class="meta">수민 님 요청("당첨 안 된 것들은 다 구독 취소해 줘") · 응모가 전부 끝난 채널만 골라 정리(구독 172 → 142) · 발표 대기·당첨·미확인 채널은 그대로 유지</span>
         </div>
-        <span class="pill green">정리</span>
+        <span class="pill blue">정리 완료</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>주말 체험단 4곳 예약 완료 확인</strong>
+          <span class="meta">12/12 우가든 · 12/13 옛날국밥·다이나믹온·물왕회관 · 10:00 알림 회차에서 연락 필요하다고 알렸더니 이미 다 예약해 두셨어요 👏</span>
+        </div>
+        <span class="pill green">확인</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>파닉스 워크북 PDF 첫 자료 요청 메일 발송</strong>
+          <span class="meta">블로그 비밀댓글로 요청한 분께 지메일로 PDF 전달 · 요청자에게 비밀답글도 함께 등록</span>
+        </div>
+        <span class="pill blue">발송</span>
+      </div>
+      <div class="item">
+        <div>
+          <strong>마운자로 2주 차 후기 최종본 완성 → 지메일 발송</strong>
+          <span class="meta">08:32~08:55 · 사진과 함께 붙여넣기용 최종본 · 12/14(월) 발행 예정</span>
+        </div>
+        <span class="pill blue">준비 완료</span>
       </div>
     </div>
   </section>
@@ -325,52 +353,45 @@
       </div>
       <div class="item">
         <div>
-          <strong>서로이웃은 정해진 만큼만, 로그인이 막히면 재시도 없이 쉼</strong>
-          <span class="meta">하루 50명 기본선 · 한도 안내가 뜨면 즉시 중단 · 12/08~09는 네이버 로그인 차단으로 신규 0명 · 내일 09:00에 한 번만 다시 시도</span>
+          <strong>서로이웃 하루 50명 선 — 한도가 뜨면 그날은 쉼</strong>
+          <span class="meta">오늘 47명(오전 25 + 오후 22)에서 일일 한도 도달 · 13:0x·15:1x·17:1x 세 번 확인해도 풀리지 않아 자정 이후 초기화로 판단 · 내일 09:00부터 재개</span>
         </div>
-        <span class="pill blue">내일 재개</span>
+        <span class="pill warm">한도 도달</span>
       </div>
       <div class="item">
         <div>
-          <strong>이웃 소통은 다른 담당과 나눠서 — 내 몫은 신청·글·체험단</strong>
-          <span class="meta">하트·댓글 순회는 별도로 돌고 있어서 오늘 방문자 회복은 검색형 글로 잡습니다 · 다이소 주방템처럼 검색으로 들어오는 글을 늘리는 방향</span>
+          <strong>이웃 소통은 별도 담당과 나눠서 — 내 몫은 신청·글·체험단</strong>
+          <span class="meta">하트·댓글 순회는 따로 돌고 있어 방문자 회복은 검색형 글로 잡는 중 · 오늘 검색 유입 33% → 39.9%로 올라온 게 그 결과</span>
         </div>
         <span class="pill green">역할 구분</span>
       </div>
       <div class="item">
         <div>
           <strong>무료 이벤트는 조건 없는 건만 — 로그인·캡차·AI 금지·허위 응답은 제외</strong>
-          <span class="meta">회원가입·SNS 인증·자동입력방지문자·'AI 대리 응모 금지' 명시 건은 응모하지 않음 · 남은 건은 직접 하실 수 있게 링크로 정리</span>
+          <span class="meta">회원가입·SNS 인증·자동입력방지문자·'AI 대리 응모 금지' 명시·공개구독 필수 건은 응모하지 않음 · 남은 건은 직접 하실 수 있게 링크로 정리</span>
         </div>
         <span class="pill green">지키는 중</span>
       </div>
       <div class="item">
         <div>
-          <strong>배송주소가 금고에 저장되면 주소 필수 이벤트를 한꺼번에</strong>
-          <span class="meta">오늘도 링케·라이프디·코숏메틱 같은 배송형 폼이 주소 필수라 못 냈어요 · 한 번만 저장해 두면 다음부터 바로 응모됩니다</span>
-        </div>
-        <span class="pill warm">대기</span>
-      </div>
-      <div class="item">
-        <div>
-          <strong>체험단은 블로그 전용으로 — 배송형 신청은 직접 요청 때만</strong>
-          <span class="meta">인스타·릴스·클립 필수 공고와 페이백·선구매형은 신청하지 않음 · 신청서에 쓴 내용은 모두 이행 · 주말만 가능한 일정은 방문일까지 확인해 신청</span>
+          <strong>체험단은 블로그 전용 — 인스타·릴스·클립 필수 공고는 신청 안 함</strong>
+          <span class="meta">선구매 페이백·배송비 본인 부담·제세공과금 조건은 그때그때 알려 드림 · 신청서에 쓴 내용은 모두 이행 · 주말만 가능한 일정은 방문일까지 확인</span>
         </div>
         <span class="pill green">지키는 중</span>
       </div>
       <div class="item">
         <div>
-          <strong>댓글·답글엔 🥹🩷 넣고 '~구요'로 · 쉼표 없이</strong>
-          <span class="meta">모든 댓글·비밀답글에 트레이드마크 이모지 · '~고요' 대신 '~구요' · 쉼표 0개 · 한두 줄로 짧게 · 사람이 쓴 것처럼 자연스럽게</span>
+          <strong>댓글·답글엔 🥹🩷 넣고 '~구요'로 · 쉼표 없이 · 한두 줄</strong>
+          <span class="meta">내 글에 달린 댓글의 답글만 비밀댓글 · 남의 글에는 공개 댓글 · 사람이 쓴 것처럼 자연스럽게</span>
         </div>
         <span class="pill green">지키는 중</span>
       </div>
       <div class="item">
         <div>
-          <strong>피클리는 '스탠다드' 등급 — 그린 이상 공고는 다음 달 재측정 뒤에</strong>
-          <span class="meta">스탠다드 공고(온누리장작구이·린온 베이크하우스 등)는 바로 신청 가능 · 쥬라리움 같은 그린 이상은 이번 달엔 어려워요</span>
+          <strong>방문 수령만 되는 이벤트는 거르기</strong>
+          <span class="meta">오늘 부평구립도서관 도서 이벤트가 부개도서관 방문 수령만 가능해서 당첨돼도 받기 어려움 · 다음부터는 방문형은 처음부터 제외</span>
         </div>
-        <span class="pill blue">기록</span>
+        <span class="pill blue">규칙 추가</span>
       </div>
     </div>
   </section>
@@ -381,36 +402,50 @@
       <div class="list">
         <div class="item">
           <div>
-            <strong>만원으로 주방 삶의 질 수직상승! 다이소 1000원짜리 주방 살림템 10가지</strong>
-            <span class="meta">오늘 09:24 발행 완료 · 게시글 224509480675 · 손잡이 바구니 4호·김치가위·구연산까지 10가지 · 9,000원대 결제 후기</span>
+            <strong>2026 연말정산 고향사랑기부제 12월 15일 전 필수! 10만 원 돌려받고 한우 600g 0원</strong>
+            <span class="meta">오늘 아침 발행(게시글 224510700492) · 15:22에 다이소 글을 제치고 조회 1위 · 114회 · 검색 유입 40% 이상</span>
           </div>
           <span class="pill pink">오늘 발행</span>
         </div>
         <div class="item">
           <div>
-            <strong>2026 연말정산 고향사랑기부제 12월 15일 전 필수! 10만 원 돌려받고 한우 600g 0원</strong>
-            <span class="meta">제목 확정·본문 최종 다듬음 · 답례품 증량 이벤트가 12/15까지 · 사진 3장·태그까지 준비 · 내일 발행 예정</span>
+            <strong>12/11(금) · 오전 보아 흑염소 후기 · 오후 영어 유튜브 추천 2편</strong>
+            <span class="meta">흑염소는 12/20 제출폼 마감 · 발행하면 카페 URL과 함께 제출폼까지 대신 접수하고 완료 화면 캡처드려요 · 영어 유튜브는 성격이 다른 글이라 시간 차 두고</span>
           </div>
           <span class="pill blue">내일 발행</span>
         </div>
         <div class="item">
           <div>
-            <strong>다음 소재 — 10분 컷 '꿀잠 배카티' (배+생강+카모마일)</strong>
-            <span class="meta">믹서기로 갈아 10분 끓이고 불 끈 뒤 카모마일 티백·꿀 · 과정별 사진 컷까지 정리해 둠 · 사진만 오면 바로 초안</span>
+            <strong>12/12(토) 우가든 후기 · 한자 6급 자료</strong>
+            <span class="meta">8급(11/28)·7급(12/04) 발행 완료 · 6급은 자료·초안·자격증 가림본이 지메일에 준비돼 있음 · 우가든은 12/12 저녁 방문 뒤 사진으로</span>
           </div>
-          <span class="pill warm">준비 중</span>
+          <span class="pill blue">토요일</span>
         </div>
         <div class="item">
           <div>
-            <strong>다음 주(12/14~20) 라인업 6편</strong>
-            <span class="meta">마운자로 2주 차 후기 · 굿윌스토어 물품 기부 연말정산 · 겨울방학 국물요리나 아이 점심 · 주말 체험단 후기 · 한자·파닉스 복습 · 겨울 속건조 성분 고르기</span>
+            <strong>12/14(월) 마운자로 2주 차 후기</strong>
+            <span class="meta">최종본과 사진을 지메일로 보내 뒀어요 · 복붙만 하시면 됩니다</span>
+          </div>
+          <span class="pill green">준비 완료</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>12/15(화) 다이소 5천 원 크리스마스 트리 → 12/16(수) 컬리 추천템 → 12/17(목) 다이소 욕실 만 원</strong>
+            <span class="meta">트리를 앞당기고 컬리를 뒤로 조정 · 욕실 시리즈는 품목을 이미 골라 두셔서 물건 도착하면 사진으로 바로 씁니다</span>
           </div>
           <span class="pill blue">편성</span>
         </div>
         <div class="item">
           <div>
-            <strong>공개 글 39건 · 4덩어리 카테고리</strong>
-            <span class="meta">후하맘 이야기 / 엄마표 홈스쿨 / 뷰티·다이어트 / 살림·나들이 · 애드포스트 미디어 등록은 검수중 · 브랜드커넥트 연동 완료</span>
+            <strong>12/18(금) 초딩 책가방 추천 · 12월 말 떡국 레시피</strong>
+            <span class="meta">검색 유입 1위 키워드가 '꽁치구이 하는법'이라 겨울 국물·레시피 계열로 롱테일을 노리는 중 · 다이소 코렉팅 선베이스(살색·블루)도 다음 주 글감에 추가</span>
+          </div>
+          <span class="pill warm">준비 중</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>공개 글 40건 · 4덩어리 카테고리</strong>
+            <span class="meta">후하맘 이야기 / 엄마표 홈스쿨 / 뷰티·다이어트 / 살림·나들이 · 애드포스트 최종 승인으로 광고 게재 중 · 브랜드커넥트 연동 완료</span>
           </div>
           <span class="pill green">공개 중</span>
         </div>
@@ -423,21 +458,21 @@
         <div class="item">
           <div>
             <strong>12/12 (토) · 저녁 우가든 참숯소갈비 운정점</strong>
-            <span class="meta">3만 원권 2인·17시부터·최소 2~3일 전 예약 · 리뷰 12/21 · 예술아노올자는 업체 연락 불가로 취소해 낮은 스타필드빌리지 운정·딸기드림팜 같은 20분 코스로</span>
+            <span class="meta">3만 원권 2인·17시부터 · <b>예약 완료</b> · 리뷰 12/21 · 예술아노올자는 업체 연락 불가로 취소해 낮은 자유롭게</span>
           </div>
-          <span class="pill blue">12/12</span>
+          <span class="pill green">예약 완료</span>
         </div>
         <div class="item">
           <div>
             <strong>12/13 (일) · 시흥 옛날국밥 → 다이나믹온 → 물왕회관</strong>
-            <span class="meta">국밥 점심 · 다이나믹온 미끄럼방지 양말(리뷰 12/17) · 물왕회관 16시 이후 꽃삼겹 2인분+잔치국수(리뷰 12/23) · 차로 16분 동선</span>
+            <span class="meta">세 곳 모두 <b>예약 완료</b> · 다이나믹온 미끄럼방지 양말(리뷰 12/17) · 물왕회관 16시 이후 꽃삼겹 2인분+잔치국수(리뷰 12/23) · 차로 16분 동선</span>
           </div>
-          <span class="pill blue">12/13</span>
+          <span class="pill green">예약 완료</span>
         </div>
         <div class="item">
           <div>
-            <strong>12/18 (금) · CAR111 다산점 스팀세차 1회</strong>
-            <span class="meta">52명 지원에 1명 선정 · 당일 오전 예약 후 오후 2시 이후 방문 · 비 오면 미루기 · 리뷰 12/28</span>
+            <strong>12/17 (목) · CAR111 다산점 스팀세차 1회</strong>
+            <span class="meta">당일 오전 예약 후 오후 2시 이후 방문 · 비·눈 오면 미루기 · 리뷰 12/28</span>
           </div>
           <span class="pill pink">확정</span>
         </div>
@@ -457,15 +492,15 @@
         </div>
         <div class="item">
           <div>
-            <strong>12/27 (토) · 노원 점프 어드벤쳐 2매</strong>
-            <span class="meta">경쟁 96명 중 10명 · 주말은 오전만 체험 가능 · 4인 중 2인 현장 결제 · 리뷰 12/21</span>
+            <strong>12/27 (일) · 노원 점프 어드벤쳐 2매</strong>
+            <span class="meta">경쟁 96명 중 10명 · 주말은 오전만 · 두 아이 모두 120cm 이상이라 미탑승 보호자는 PLAY 체험권 별도 · 리뷰 12/29</span>
           </div>
           <span class="pill pink">당첨</span>
         </div>
         <div class="item">
           <div>
-            <strong>12/10 (목) 10:00 · 12/17 (목) 10:00 예약 알림</strong>
-            <span class="meta">10일은 우가든·옛날국밥·다이나믹온·물왕회관 4곳 · 17일은 CAR111(날씨 확인)·스시노칸도 · 최소 2~3일 전 예약 필수</span>
+            <strong>예약·준비 알림</strong>
+            <span class="meta">12/17 10:03에 CAR111(날씨 확인)·스시노칸도·포천옥·예술정원·담가화로구이 5곳을 한 번에 · 최소 2~3일 전 예약 필수</span>
           </div>
           <span class="pill warm">알림 예약</span>
         </div>
@@ -475,99 +510,111 @@
 
   <section class="grid-2">
     <div class="card">
-      <h2>🏆 체험단 현황 (12월 16곳)</h2>
+      <h2>🏆 체험단 현황 (12월 17곳)</h2>
       <div class="list">
         <div class="item">
           <div>
             <strong>리뷰 완료 6곳 — 해품달 · 모래알쏭쏭 · 박서방춘천닭갈비 · 양평양화로 · 굼프로 · 구리 대접</strong>
-            <span class="meta">양평양화로는 레뷰 등록까지 완료 · 굼프로는 44,000원 현장 환불 확인만 남음 · 구리 대접은 강남맛집 URL 등록 대기(마감 12/15)</span>
+            <span class="meta">양평양화로는 레뷰 콘텐츠 등록까지 완료 · 구리 대접은 발행과 강남맛집 URL 등록 완료 · 굼프로는 현장 전액 환불 확인</span>
           </div>
           <span class="pill green">완료</span>
         </div>
         <div class="item">
           <div>
-            <strong>다녀올 5일 — 12/12·13·18·19·20 (그리고 12/27)</strong>
+            <strong>🆕 맘스홀릭 보아 흑염소 체험단 당첨 (69,000원)</strong>
+            <span class="meta">제품 12/11까지 수령 · 카페 후기 게시판 1건 오늘 완료 · 개인 블로그 1건 내일 발행 · 인스타는 선택(우수후기 가산) · 제출폼 마감 12/20</span>
+          </div>
+          <span class="pill pink">새 당첨</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>다녀올 6일 — 12/12·13·17·19·20·27</strong>
             <span class="meta">우가든 / 옛날국밥·다이나믹온·물왕회관 / CAR111 / 스시노칸도 / 포천옥·예술정원1999·담가화로구이 / 노원 점프</span>
           </div>
           <span class="pill blue">방문 예정</span>
         </div>
         <div class="item">
           <div>
-            <strong>발표 대기 — 12/10 · 12/11 · 12/16 · 12/17</strong>
-            <span class="meta">12/10 포포몬 일산 킨텍스 키즈월드·호랑이키친(상시선정) / 12/11 디너의여왕 다예린 / 12/16 수락산스파빌·고반식당·육감돼지·헬로팬닭갈비·얼리언스 립타투 / 12/17 손정보쌈 별내역점 점심</span>
+            <strong>발표 대기 — 내일(12/11) 5곳부터</strong>
+            <span class="meta">12/11 디너의여왕 다예린·강남맛집 안데르센 정원·레뷰 퍼스트가든/밀크바오밥·리뷰노트 올림프 / 12/12 리뷰노트 트윈트리 / 12/15 동양화양꼬치·신비면옥 / 12/16 쿠우쿠우 하남미사·얼리언스 2건 / 12/17 아바이감자옹심이·알라이 21차 / 12/19 당케돈카츠</span>
           </div>
-          <span class="pill blue">12/10~</span>
+          <span class="pill blue">12/11~</span>
         </div>
         <div class="item">
           <div>
-            <strong>오늘은 신규 신청 0곳 — 후보만 정리해 둠</strong>
-            <span class="meta">피클리 로그인이 저장돼 다음엔 바로 신청 가능 · 온누리장작구이만 신청했다가 예약 마감으로 당일 취소 · 서울오빠 삼대옥 딸기찹쌀떡은 신청 한마디까지 써 둠(마감 12/10)</span>
+            <strong>오늘 새로 접수 5건 + 포포몬 배송형 4건</strong>
+            <span class="meta">동양화양꼬치(7만원·일요일만·칭따오 1병) · 쿠우쿠우 하남미사(무한리필 2인) · 아바이감자옹심이(택배비 착불·취소 불가) · 알라이 21차(구리 3.5만원·일요일 휴무) · 트윈트리(5만원·주말) / 포포몬은 12/16~17 모집 마감 상시선정</span>
+          </div>
+          <span class="pill green">접수 완료</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>강남맛집 09일 발표 4건은 미선정으로 정리</strong>
+            <span class="meta">참누렁소·교감막국수·돌담집 본점·흑염소가 선정 목록에 없음 · 신청 중 5건(스시소리·새벽스시·아라옥·통큰장어·안데르센)은 발표 대기</span>
+          </div>
+          <span class="pill warm">정리</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>피클리 후보 2건은 아직 안 넣었어요</strong>
+            <span class="meta">이가원항아리수제비 신사역(5만원·4인·마감 12/13) · 153포인츠 부대찌개 용인(4만원·3인까지·12/21까지 방문) · 원하시면 바로 신청합니다</span>
           </div>
           <span class="pill warm">선택 대기</span>
-        </div>
-        <div class="item">
-          <div>
-            <strong>강남맛집 마이페이지는 아직 미확인</strong>
-            <span class="meta">12/09 발표 참누렁소·교감막국수·돌담집 본점과 OPNNG 최종 판정이 로그인 뒤에 걸려 있어요 · 네이버 로그인이 풀리면 한 번에 확인</span>
-          </div>
-          <span class="pill warm">로그인 대기</span>
         </div>
       </div>
     </div>
 
     <div class="card">
-      <h2>🎁 유튜브 이벤트 (오늘 17건 · 누적 177건)</h2>
+      <h2>🎁 유튜브 이벤트 (오늘 15건 · 누적 약 197건)</h2>
       <div class="list">
         <div class="item">
-          <div><strong>오늘 17건 — 오후·저녁 5회차로 나눠 응모 · 스팸 보류 0건</strong><span class="meta">키보드·공기청정기·공연 티켓·식품·뷰티까지 · 전건 등록 뒤 최신순에서 노출 확인 · 아침 댓글 모듈 장애는 오후에 풀림</span></div>
+          <div><strong>오늘 15건 — 여섯 회차로 나눠 응모 · 스팸 보류 0건</strong><span class="meta">쿠션·키보드·다이어리·목도리·포켓몬카드까지 · 전건 재로딩 뒤 최신순에서 내 댓글 노출 확인 · 오전 댓글 모듈 먹통은 오후에 풀림</span></div>
           <span class="pill green">응모 완료</span>
         </div>
         <div class="item">
-          <div><strong>첫 당첨 — '안녕~모두의 경민 언니' 아이아로 케어톡스 바디오일 1병</strong><span class="meta">12/07 당첨자 발표 게시물에서 내 핸들 확인 · 배송지 포함 폼 제출 완료 · 별도 회신 요구 없음</span></div>
-          <span class="pill pink">당첨</span>
-        </div>
-        <div class="item">
-          <div><strong>오늘 확인 결과 — 당첨 0 · 미당첨 7건 확정</strong><span class="meta">캐논코리아·여행은 인천이지·미래에셋·NCS·현대리바트·KTV국민방송·KB국민은행 · 정보 입력 기한이 있는 건은 이미 지나 대상 아님</span></div>
+          <div><strong>오늘 확인 결과 — 당첨 0 · 미당첨 2건 확정</strong><span class="meta">산업통상부(40명 명단 대조) · 겁누나(당첨자 1명) · TIPA 닷밀은 명단 없이 개별 문자(12/11까지)라 문자함 확인 몫</span></div>
           <span class="pill warm">결과</span>
         </div>
         <div class="item">
-          <div><strong>아직 발표 전 8건 — 12/10 14:00에 다시</strong><span class="meta">TIPA·경북신용보증재단·KFruit·고용노동부·한화솔루션·LG유플러스·우동부부(추첨 영상)·겁누나(12/09 19:30 발표 → 내일 고정댓글 확인)</span></div>
+          <div><strong>아직 발표 전 14건 — 내일 14:00에 일괄 재확인</strong><span class="meta">꿈돌이·풀무원·행정안전부·아트박스·연평도·DDDD·기상청·호주청정우·경북신보①·KFruit·고용노동부·한화솔루션·LG유플러스·우동부부 · 코웨이·배민·이노엔은 개별 통보라 미확인</span></div>
           <span class="pill blue">재확인</span>
         </div>
         <div class="item">
-          <div><strong>발표 일정 — 12/10 ~ 12/27</strong><span class="meta">12/10 꿈돌이 드림TV·풀무원·행정안전부·아트박스·코웨이·기상청·배민외식업광장·호주청정우 / 12/11 제주항공·오야·우디네 / 12/13 지구별하루·뽀꾸 / 12/16 LG그룹·마리스 / 12/21 오늘의 형태·채리어 / 12/25 노랑돌 / 12/27 키린이</span></div>
-          <span class="pill blue">12월 중</span>
+          <div><strong>내일(12/11) 발표 예정 — 유튜브·웹 15건 + 체험단 5건</strong><span class="meta">제주항공·노랑돌·오도키·우디네·정샘물·교보증권·경북신보②·질병관리청·NH-Amundi·TIPA 닷밀·배민외식업광장·KSPO·하나TV·로봇산업진흥원·과정평가형 / 다예린·안데르센 정원·퍼스트가든·밀크바오밥·올림프 · 오늘 마감한 포포몬 호랑이키친 판정도</span></div>
+          <span class="pill blue">내일</span>
         </div>
         <div class="item">
-          <div><strong>문자·메일로 오는 건 따로 챙겨 주세요</strong><span class="meta">볼보그룹코리아는 개별 문자 발표 · 마이리얼트립 골든티켓 1주차는 17시 추첨에서 다른 분(p07****)이 당첨 · 2주차는 사이트가 아직 1주차 템플릿이라 응모 불가</span></div>
+          <div><strong>첫 당첨 — '안녕~모두의 경민 언니' 아이아로 케어톡스 바디오일 1병</strong><span class="meta">12/07 발표 게시물에서 내 핸들 확인 · 배송지 포함 폼 제출 완료 · 이 채널은 당첨이라 구독 유지</span></div>
+          <span class="pill pink">당첨</span>
+        </div>
+        <div class="item">
+          <div><strong>문자·메일로 오는 건 따로 챙겨 주세요</strong><span class="meta">TIPA 네이버 상품권 1만원(12/11까지 개별 문자) · 마이리얼트립 골든티켓 1주차는 다른 분이 당첨돼 2주 차부터 다시 · 제주항공 보딩뮤직은 12/11 개별 문자</span></div>
           <span class="pill blue">직접 확인</span>
         </div>
       </div>
     </div>
-  </section>
-
-  <section class="grid-2">
+  <!-- 웹 이벤트 -->
     <div class="card">
-      <h2>🌐 웹·공공기관 이벤트 (오늘 9건)</h2>
+      <h2>🌐 웹·공공기관 이벤트 (오늘 5건)</h2>
       <div class="list">
         <div class="item">
-          <div><strong>제가 대신 낸 5건</strong><span class="meta">오토닉스 50주년 2주차 · 창원문화재단 웹진 퀴즈 · 세계김치연구소 HELLO KIMCHI · TS매거진 겨울호 안전수칙 6문항 · 사이언스올 새해 인사말(별·무지개)</span></div>
+          <div><strong>오전 3건</strong><span class="meta">부천시 부천페이 퀴즈(아메리카노 100명·발표 12/23) · 대구시 금주의 퀴즈 382회(정답 '인권'·5천원 10명·발표 12/14) · 투어전북 뉴스레터 구독(네이버페이 5천원 50명·발표 12/22)</span></div>
           <span class="pill green">제출 완료</span>
         </div>
         <div class="item">
-          <div><strong>수민 님이 직접 하신 4건</strong><span class="meta">광주 광산구 SNS 만족도 · 한국장애인개발원 인지도 · 2차 국가어항 인식도 · 세종사이버대 AI 퀴즈 3주차</span></div>
-          <span class="pill pink">직접 응모</span>
+          <div><strong>오후 3:30 회차 2건</strong><span class="meta">경기도의회 홈페이지 만족도 조사(커피 100명·~12/18·8페이지 23문항) · 동학농민혁명기념재단 12월 퀴즈(정답 '산타 비밀 기지'·네이버페이 1만원)</span></div>
+          <span class="pill green">제출 완료</span>
         </div>
         <div class="item">
-          <div><strong>대리 응모 풀은 15회 연속 소진 — 그래도 저녁에 1건 더 찾았어요</strong><span class="meta">모아픽·한푼줍줍·이벤트모아·모아득·오늘도득템·실속플러스·이벤트하우스를 전량 다시 훑었지만 남은 건 인스타 인증·회원 로그인·이용자 전제뿐 · 사이언스올은 정답 근거를 페이지 링크로 대조해 제출</span></div>
+          <div><strong>대리 응모 풀은 여전히 소진 상태</strong><span class="meta">모아픽·한푼줍줍·이벤트모아·모아득·오늘도득템·실속플러스·이벤트하우스를 다시 훑었지만 남은 건 인스타 인증·회원 로그인·이용자 전제뿐</span></div>
           <span class="pill warm">풀 소진</span>
         </div>
         <div class="item">
-          <div><strong>후하맘 님이 직접 하면 1~3분인 알짜</strong><span class="meta">아산시설관리공단 청렴 퀴즈(네이버 로그인·커피 20명·~12/13) · 국토안전관리원 점검·진단 평가제도 설문(국민생각함 간편인증·선착순 100명 1만 원·~12/18) · 우유자조금관리위원회 우유 음용 설문 · TS매거진 '사진 속 공간 맞추기'(겨울호 웹진 공개 후)</span></div>
+          <div><strong>수민 님이 직접 하면 1~3분인 알짜</strong><span class="meta">부산시보 12월호 숨은그림찾기(1만원 30명·~12/24, 사진 첨부 필요) · 아산시설관리공단 청렴 퀴즈(~12/13) · 국토안전관리원 설문(~12/18, 선착순 100명 1만 원)</span></div>
           <span class="pill blue">직접 참여</span>
         </div>
         <div class="item">
-          <div><strong>이번 주 발표 — 12/11 · 12/12 · 12/15 · 12/23</strong><span class="meta">12/11 성평등가족부·경북 웰니스 투표 / 12/12 노원구 4행시 / 12/15 강북구 캐릭터 / 12/23 방송통계포털 · 인천의정소식 166호는 12/07 제출분이 유효</span></div>
+          <div><strong>이번 주 발표 — 12/11 · 12/12 · 12/14 · 12/15 · 12/23</strong><span class="meta">12/11 성평등가족부·경북 웰니스 / 12/12 노원구 4행시 / 12/14 대구 금주의 퀴즈 / 12/15 강북구 캐릭터 / 12/23 방송통계포털·부천페이</span></div>
           <span class="pill blue">12월 중</span>
         </div>
       </div>
@@ -578,31 +625,38 @@
       <div class="list">
         <div class="item">
           <div>
-            <strong>네이버 로그인 — 내일 09:00에 한 번만 다시</strong>
-            <span class="meta">12:30에도 영수증 보안확인이 떠서 입력 없이 닫았어요 · 12/4~12/6에는 이틀 만에 풀렸으니 내일 재시도 · 풀리면 서로이웃 25명부터</span>
+            <strong>내일 09:00 서로이웃 25명 재개</strong>
+            <span class="meta">오늘 47명에서 일일 한도 · 세 번 확인해도 안 풀려 자정 초기화로 판단 · 미사용 후보 16곳(p0331·numine-·da-eun_n 등) 그대로 대기</span>
           </div>
           <span class="pill warm">내일</span>
         </div>
         <div class="item">
           <div>
-            <strong>배송주소 한 번 저장하면 응모가 확 늘어요</strong>
-            <span class="meta">링케 겨울 선물·라이프디 독서대·코숏메틱처럼 주소가 필수인 무료 이벤트가 계속 나오는데 주소가 저장돼 있지 않아 못 내고 있어요</span>
+            <strong>보아 흑염소 제출폼 — 내일 블로그 링크 주시면 제가 접수</strong>
+            <span class="meta">카페 후기와 블로그 URL을 넣어 12/20 마감 폼에 접수하고 완료 화면 캡처까지 전달 · 기한 놓치면 69,000원 변상 조건이라 꼭 12/11에</span>
           </div>
-          <span class="pill warm">확인 필요</span>
+          <span class="pill warm">내일</span>
         </div>
         <div class="item">
           <div>
-            <strong>강남맛집 마이페이지 — 로그인 풀리면 바로</strong>
-            <span class="meta">12/09 발표 참누렁소·교감막국수·돌담집 본점 · OPNNG 판정 · 구리 대접 리뷰 URL 등록이 한 번에 걸려 있어요</span>
+            <strong>다이소 욕실 만 원 시리즈 — 물건 오면 사진 주세요</strong>
+            <span class="meta">품목은 이미 골라 두셨고 12/17(목) 발행 예정 · 사진 받으면 초안까지 바로</span>
           </div>
-          <span class="pill warm">대기</span>
+          <span class="pill blue">12/17</span>
         </div>
         <div class="item">
           <div>
-            <strong>포포몬 상시선정 결과 — 12/10</strong>
-            <span class="meta">일산 킨텍스 키즈월드(신청 149/모집 100) · 호랑이키친(217/모집 100) · 둘 다 오늘·내일 모집 마감이라 12/10에 선정 탭 확인</span>
+            <strong>피클리 후보 2건 신청 여부</strong>
+            <span class="meta">이가원항아리수제비(마감 12/13·4인 가능·서울 신사) · 153포인츠 부대찌개 용인(즉시 확정·3인까지·12/19~20 방문 가능) · 원하시면 오늘 밤에라도 넣어 둘게요</span>
           </div>
-          <span class="pill blue">12/10</span>
+          <span class="pill warm">선택 대기</span>
+        </div>
+        <div class="item">
+          <div>
+            <strong>포포몬 상시선정 — 12/16~17 마감</strong>
+            <span class="meta">닥터두두두(12/16) · 모카리움·원웨이·휘게(12/17) · 선정되면 리뷰 마감이 12/28~30에 몰려 일정 배분 필요</span>
+          </div>
+          <span class="pill blue">대기</span>
         </div>
         <div class="item">
           <div>
@@ -613,22 +667,22 @@
         </div>
         <div class="item">
           <div>
-            <strong>국토교통부 감사 캠페인 · 한화솔루션 — 아직 게시물이 없어요</strong>
-            <span class="meta">한화솔루션은 사흘째 발표가 없고 국토부도 공지가 없어요 · 12/10 14:00 회차에서 다시 봅니다</span>
+            <strong>쿠팡체험단 재입고 확인</strong>
+            <span class="meta">도가니곰탕이 12/09 품절로 취소되고 쿠폰이 초기화됐어요 · 재입고는 자정 전후·평일 오전 9~10시가 많아 그때 다시 · 12/22 15:55 고가 오픈 알림은 그대로</span>
           </div>
-          <span class="pill blue">재확인</span>
+          <span class="pill warm">대기</span>
         </div>
         <div class="item">
           <div>
             <strong>리뷰 마감이 몰리는 날</strong>
-            <span class="meta">12/15 대접 · 12/16 모래알쏭쏭·양평 · 12/17 다이나믹온 · 12/21 우가든·노원 점프 · 12/22 예술정원·담가화로구이 · 12/23 물왕회관 · 12/24 스시노칸도 · 12/25 사생활·우나기칸·당케돈카츠 · 12/28 세차·국밥 · 12/29 포천옥</span>
+            <span class="meta">12/17 다이나믹온 · 12/20 보아 흑염소(제출폼) · 12/21 우가든 · 12/22 예술정원·담가화로구이 · 12/23 물왕회관 · 12/24 스시노칸도 · 12/28 CAR111·옛날국밥 · 12/29 포천옥·노원 점프</span>
           </div>
           <span class="pill pink">일정 관리</span>
         </div>
         <div class="item">
           <div>
-            <strong>지메일 휴지통 비우기</strong>
-            <span class="meta">정리해 둔 2,500여 통이 휴지통에 있음 · 예전 업무 메일과 구글플레이 환불 메일 확인 후 직접 비우기</span>
+            <strong>지메일 휴지통 비우기 · 정기 협찬 회신</strong>
+            <span class="meta">정리해 둔 2,500여 통이 휴지통에 있음 · 핀잇·떡잎사주 제안은 이미 정리 · 새 제안 오면 바로 알려 드릴게요</span>
           </div>
           <span class="pill blue">직접 확인</span>
         </div>
@@ -645,7 +699,7 @@
       </div>
       <div class="routine">
         <div class="time">09:00</div>
-        <div class="name">블로그 서로이웃 25명 (내일 로그인 재시도)</div>
+        <div class="name">블로그 서로이웃 25명 (로그인 복구 완료)</div>
       </div>
       <div class="routine">
         <div class="time">매일 09:00</div>
@@ -673,14 +727,13 @@
       </div>
     </div>
     <div class="note" style="margin-top: 12px;">
-      <b>내일(12/10 목) 챙길 것</b><br>
-      · <b>09:00 네이버 로그인 한 번만 재시도</b> → 풀리면 서로이웃 25명 재개 + 강남맛집 마이페이지(참누렁소·교감막국수·돌담집·OPNNG·대접 URL)<br>
-      · <b>연말정산 고향사랑기부제 한우 600g 글 발행</b> (제목 확정·본문 최종본 준비 완료)<br>
-      · <b>10:00 예약 알림</b> 우가든·옛날국밥·다이나믹온·물왕회관 4곳<br>
-      · <b>14:00 당첨 확인</b> 겁누나 고정댓글 + 12/10 발표 8건 + 미발표분(TIPA·경북신보·KFruit·고용노동부·한화솔루션·LG유플러스)<br>
-      · <b>쿠팡체험단 재입고</b> 자정 전후·평일 오전 9~10시 새로고침 · 12/22 15:55 알림은 그대로<br>
-      · <b>포포몬 상시선정</b> 12/10 결과 확인 · <b>디너의여왕 다예린</b> 발표는 12/11<br>
-      · 배송주소를 한 번 저장해 두면 주소 필수 무료 이벤트를 바로 응모할 수 있어요
+      <b>내일(12/11 금) 챙길 것</b><br>
+      · <b>오전 보아 흑염소 후기 발행</b> → 링크 주시면 카페 URL과 함께 제출폼 접수·완료 캡처까지 (마감 12/20, 미이행 시 69,000원 변상 조건)<br>
+      · <b>오후 영어 유튜브 추천 2편</b> · <b>09:00 서로이웃 25명 재개</b>(오늘 한도 소진)<br>
+      · <b>14:00 당첨 확인</b> 내일 발표 15건 + 체험단 5곳 + 어제 못 본 미발표 14건 + 포포몬 호랑이키친 판정<br>
+      · <b>문자함 확인</b> TIPA 네이버 상품권 1만 원(12/11까지) · 제주항공 보딩뮤직(12/11 개별 문자)<br>
+      · <b>09:15 쿠팡 리뷰</b> 9.15 배송 드라이기 1건이 오늘부터 대상<br>
+      · <b>쿠팡체험단 재입고</b> 자정 전후·평일 오전 9~10시 새로고침 · 피클리 후보 2건은 선택만 주시면 바로
     </div>
   </section>
 
